@@ -20,7 +20,24 @@ object
 
 */
 
-console.log(typeof isLogged);
-console.log(typeof "Ram")
-console.log(typeof null); //object
-console.log(typeof undefined); //undefined
+// console.log(typeof isLogged);
+// console.log(typeof "Ram")
+// console.log(typeof null); //object
+// console.log(typeof undefined); //undefined
+const id = Symbol('123');
+const anotherId = Symbol('123')
+console.log(id);
+console.log(anotherId)
+console.log(id == anotherId)
+
+const myArr = ["Ram", "Shaym", "Gopal"]
+
+let myFunc = function(){
+    console.log("Hello world!");
+}
+
+let myObject = {
+    "name" : "Ram",
+    "Roll" : 12,
+    "Age" : 45
+}
